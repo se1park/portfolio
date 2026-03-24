@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>se1park Portfolio</title>
+  <meta name="description" content="Portfolio page linking to collaboration repositories." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="hero">
+      <div>
+        <h1>se1park Portfolio</h1>
+        <p class="subtitle">A single page hub for collaboration repositories.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="https://github.com/se1park" target="_blank" rel="noreferrer">GitHub Profile</a>
+        <a class="btn btn-secondary" href="#projects">View Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="filters">
+          <input id="search" class="search" type="search" placeholder="Search repositories…" autocomplete="off" />
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite"></div>
+
+      <noscript>
+        <p>This page needs JavaScript enabled to render the repository cards.</p>
+      </noscript>
+    </section>
+
+    <footer class="footer">
+      <p>Last updated: <time datetime="2026-03-24">2026-03-24</time></p>
+      <p class="muted">Hosted on GitHub Pages.</p>
+    </footer>
+  </main>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
